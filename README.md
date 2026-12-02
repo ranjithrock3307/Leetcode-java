@@ -9,6 +9,7 @@ learn more
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0605-can-place-flowers](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0605-can-place-flowers) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/ranjithrock3307/Leetcode-java/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Greedy
 |  |
@@ -46,4 +47,8 @@ learn more
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Math
+|  |
+| ------- |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 <!---LeetCode Topics End-->
