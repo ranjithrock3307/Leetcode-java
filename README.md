@@ -6,6 +6,7 @@ learn more
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0605-can-place-flowers](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0605-can-place-flowers) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/ranjithrock3307/Leetcode-java/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
@@ -23,6 +24,7 @@ learn more
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0234-palindrome-linked-list](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
