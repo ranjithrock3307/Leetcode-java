@@ -8,6 +8,7 @@ learn more
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0605-can-place-flowers](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0605-can-place-flowers) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/ranjithrock3307/Leetcode-java/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -25,6 +26,7 @@ learn more
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
@@ -46,6 +48,7 @@ learn more
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Tree
 |  |
 | ------- |
