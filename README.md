@@ -6,6 +6,7 @@ learn more
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -58,4 +59,8 @@ learn more
 | ------- |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
