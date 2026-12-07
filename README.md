@@ -32,6 +32,7 @@ learn more
 | [0234-palindrome-linked-list](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0234-palindrome-linked-list) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
+| [2396-strictly-palindromic-number](https://github.com/ranjithrock3307/Leetcode-java/tree/master/2396-strictly-palindromic-number) |
 ## Stack
 |  |
 | ------- |
@@ -60,6 +61,7 @@ learn more
 ## Math
 |  |
 | ------- |
+| [2396-strictly-palindromic-number](https://github.com/ranjithrock3307/Leetcode-java/tree/master/2396-strictly-palindromic-number) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Hash Table
@@ -74,4 +76,8 @@ learn more
 |  |
 | ------- |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0557-reverse-words-in-a-string-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/ranjithrock3307/Leetcode-java/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
