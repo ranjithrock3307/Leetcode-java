@@ -11,6 +11,7 @@ learn more
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0605-can-place-flowers](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0605-can-place-flowers) |
+| [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/ranjithrock3307/Leetcode-java/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -61,6 +62,7 @@ learn more
 ## Math
 |  |
 | ------- |
+| [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
 | [2396-strictly-palindromic-number](https://github.com/ranjithrock3307/Leetcode-java/tree/master/2396-strictly-palindromic-number) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -80,4 +82,20 @@ learn more
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/ranjithrock3307/Leetcode-java/tree/master/2396-strictly-palindromic-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
