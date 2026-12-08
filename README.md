@@ -10,6 +10,7 @@ learn more
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 | [0605-can-place-flowers](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0605-can-place-flowers) |
 | [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
@@ -31,6 +32,7 @@ learn more
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0234-palindrome-linked-list) |
+| [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
 | [2396-strictly-palindromic-number](https://github.com/ranjithrock3307/Leetcode-java/tree/master/2396-strictly-palindromic-number) |
@@ -55,6 +57,7 @@ learn more
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Tree
 |  |
 | ------- |
@@ -70,9 +73,11 @@ learn more
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0001-two-sum) |
+| [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
