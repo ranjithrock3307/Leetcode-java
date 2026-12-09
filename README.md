@@ -15,6 +15,7 @@ learn more
 | [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/ranjithrock3307/Leetcode-java/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -36,6 +37,7 @@ learn more
 | [0557-reverse-words-in-a-string-iii](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
 | [2396-strictly-palindromic-number](https://github.com/ranjithrock3307/Leetcode-java/tree/master/2396-strictly-palindromic-number) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Stack
 |  |
 | ------- |
@@ -103,4 +105,8 @@ learn more
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
+## Simulation
+|  |
+| ------- |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3069-distribute-elements-into-two-arrays-i) |
 <!---LeetCode Topics End-->
