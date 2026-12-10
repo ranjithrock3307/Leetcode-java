@@ -92,6 +92,7 @@ learn more
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0338-counting-bits) |
 | [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
 ## Minimax
 |  |
@@ -109,4 +110,8 @@ learn more
 |  |
 | ------- |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3069-distribute-elements-into-two-arrays-i) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
