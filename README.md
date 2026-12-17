@@ -11,6 +11,7 @@ learn more
 | [0033-search-in-rotated-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 | [0605-can-place-flowers](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0605-can-place-flowers) |
 | [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
@@ -51,6 +52,7 @@ learn more
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0169-majority-element) |
 ## Tree
 |  |
 | ------- |
@@ -77,10 +79,12 @@ learn more
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -116,4 +120,12 @@ learn more
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0338-counting-bits) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
