@@ -9,6 +9,7 @@ learn more
 | [0001-two-sum](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0033-search-in-rotated-sorted-array) |
+| [0066-plus-one](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0066-plus-one) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0169-majority-element) |
@@ -72,6 +73,7 @@ learn more
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0066-plus-one) |
 | [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
 | [2396-strictly-palindromic-number](https://github.com/ranjithrock3307/Leetcode-java/tree/master/2396-strictly-palindromic-number) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/ranjithrock3307/Leetcode-java/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
