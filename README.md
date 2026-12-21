@@ -15,6 +15,7 @@ learn more
 | [0169-majority-element](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
 | [0419-battleships-in-a-board](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0419-battleships-in-a-board) |
+| [0496-next-greater-element-i](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0605-can-place-flowers) |
 | [0877-stone-game](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0977-squares-of-a-sorted-array) |
@@ -46,6 +47,7 @@ learn more
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0496-next-greater-element-i) |
 ## Recursion
 |  |
 | ------- |
@@ -84,6 +86,7 @@ learn more
 | [0001-two-sum](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0349-intersection-of-two-arrays) |
+| [0496-next-greater-element-i](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0496-next-greater-element-i) |
 ## Sorting
 |  |
 | ------- |
@@ -139,4 +142,8 @@ learn more
 |  |
 | ------- |
 | [0419-battleships-in-a-board](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0419-battleships-in-a-board) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
