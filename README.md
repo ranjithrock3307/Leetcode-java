@@ -48,6 +48,7 @@ learn more
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0496-next-greater-element-i) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Recursion
 |  |
 | ------- |
@@ -62,6 +63,7 @@ learn more
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -140,6 +142,7 @@ learn more
 | ------- |
 | [0419-battleships-in-a-board](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0419-battleships-in-a-board) |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0559-maximum-depth-of-n-ary-tree) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/ranjithrock3307/Leetcode-java/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Matrix
 |  |
 | ------- |
